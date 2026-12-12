@@ -10,26 +10,26 @@ class UserAccount(ABC):
         self.username = username.strip()
         self.trainer_id = trainer_id
 
-        @property
-        def user_id(self):
-            return self._user_id
+    @property
+    def user_id(self):
+        return self._user_id
 
-        @property
-        def username(self):
-            return self._username
+    @property
+    def username(self):
+        return self._username
 
-        @property
-        def trainer_id(self):
-            return self._trainer_id
+    @property
+    def trainer_id(self):
+        return self._trainer_id
 
-        @property
-        @abstractmethod
-        def role(self):
+    @property
+    @abstractmethod
+    def role(self):
             pass
 
-        @abstractmethod
-        def dashboard_options(self):
-            pass
+    @abstractmethod
+    def dashboard_options(self):
+        pass
 
 class AdminAccount(UserAccount):
     @property
